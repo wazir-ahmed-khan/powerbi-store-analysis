@@ -1,6 +1,6 @@
 # Power BI Store Data Analysis
 
-A hands-on project exploring data cleaning and dashboard building in Power BI.
+A beginner friendly, hands on project exploring basic data cleaning and dashboard building in Power BI.
 
 ## Dataset
 - 23 observations across 2 connected source files
