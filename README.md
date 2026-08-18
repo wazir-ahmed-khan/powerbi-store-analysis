@@ -1,88 +1,101 @@
 # Power BI Store Data Analysis
 
-A foundational Power BI project focused on data cleaning, transformation, data modeling, and interactive dashboard development.
+A foundational Power BI data analysis project focused on **data cleaning, transformation, data modeling, and interactive dashboard development**.
 
-## Dataset
+## 📊 Project Overview
 
-The project uses two connected source files containing **23 observations**:
+This project demonstrates the fundamentals of working with Power BI using a small store dataset. The workflow covers importing data from multiple sources, cleaning and transforming the data using Power Query, establishing relationships between datasets, and creating an interactive dashboard to present key metrics.
 
-* [`store_detail_dataset.csv`](data/raw/store_detail_dataset.csv) — Main store transaction data
-* [`code_reference.xlsx`](data/raw/code_reference.xlsx) — Lookup/reference table
+**Project Level:** Foundational
 
-The dataset is relatively small and is intended primarily for practicing fundamental Power BI and data analytics concepts.
+> **Note:** The dataset contains a small number of observations and is intended primarily for practicing fundamental data analytics and Power BI concepts rather than large-scale business analysis.
 
-## What Was Done
+## 📁 Dataset
 
-* Loaded and connected both source files in Power BI
-* Cleaned and transformed the data using Power Query
-* Removed data inconsistencies and corrected data types
-* Created relationships between the datasets
-* Exported the cleaned dataset as [`cleaned_store_dataset.xlsx`](data/cleaned/cleaned_store_dataset.xlsx)
-* Built an interactive Power BI dashboard
+The project uses two source files:
 
-### Dashboard Features
+* `store_detail_dataset.csv` — Main store transaction dataset
+* `code_reference.xlsx` — Reference/lookup table used to support the data model
 
-* **Sales by Ship Mode** — Pie chart showing sales distribution across shipping methods
-* **Sales by Region** — Bar chart comparing sales across regions
-* **Store Locations by State** — Map visualization showing store locations
-* **Order Count** — KPI displaying the total number of orders
-* **Customer Count** — KPI displaying the number of customers
+The datasets contain **23 observations** and were used to practice data preparation and modeling.
 
-## Dashboard Preview
+## 🛠️ Tools & Technologies
+
+* **Microsoft Power BI**
+* **Power Query** — Data cleaning and transformation
+* **Microsoft Excel** — Reference data and cleaned dataset
+* **CSV** — Raw transaction data
+
+## 🔄 Data Preparation
+
+The following steps were performed:
+
+1. Imported the CSV and Excel source files into Power BI.
+2. Connected the datasets using the appropriate reference fields.
+3. Cleaned and transformed the data using Power Query.
+4. Removed inconsistencies and corrected data types.
+5. Created relationships within the data model.
+6. Exported the cleaned dataset as `cleaned_store_dataset.xlsx`.
+7. Built an interactive dashboard to visualize the results.
+
+## 📈 Dashboard
+
+The dashboard includes the following visualizations and key performance indicators:
+
+* **Sales by Ship Mode** — Pie chart showing the distribution of sales across different shipping methods.
+* **Sales by Region** — Bar chart comparing sales across geographical regions.
+* **Store Locations by State** — Map visualization showing store distribution.
+* **Order Count** — KPI displaying the total number of orders.
+* **Customer Count** — KPI displaying the number of customers.
+
+### Dashboard Preview
 
 ![Power BI Dashboard](reports/dashboard_preview.png)
 
-## Data Model
+## 🗂️ Data Model
 
-![Power BI Data Model](reports/data_model.png)
+The project uses a connected data model consisting of the main store dataset and a reference table.
 
-## Project Files
+![Data Model](reports/data_model.png)
 
-### Raw Data
-
-* [`store_detail_dataset.csv`](data/raw/store_detail_dataset.csv)
-* [`code_reference.xlsx`](data/raw/code_reference.xlsx)
-
-### Cleaned Data
-
-* [`cleaned_store_dataset.xlsx`](data/cleaned/cleaned_store_dataset.xlsx)
-
-### Reports
-
-* [`Dashboard Preview`](reports/dashboard_preview.png)
-* [`Data Model`](reports/data_model.png)
-
-## Folder Structure
+## 📂 Project Structure
 
 ```text
 powerbi-store-analysis/
+│
 ├── data/
 │   ├── raw/
 │   │   ├── store_detail_dataset.csv
 │   │   └── code_reference.xlsx
+│   │
 │   └── cleaned/
 │       └── cleaned_store_dataset.xlsx
+│
 ├── reports/
 │   ├── dashboard_preview.png
 │   └── data_model.png
+│
 └── README.md
 ```
 
-## Skills Demonstrated
+## 🎯 Key Learning Outcomes
 
-* Power BI
-* Power Query
-* Data Cleaning
-* Data Transformation
-* Data Modeling
-* Data Visualization
-* KPI Development
-* Working with CSV and Excel datasets
+This project provided practical experience with:
 
-## Future Improvements
+* Importing data from multiple file formats
+* Cleaning and transforming data using Power Query
+* Working with relationships between datasets
+* Creating a basic data model
+* Building Power BI visualizations
+* Using KPIs to present important metrics
+* Organizing a data analytics project for GitHub
 
-* Add more advanced DAX measures
-* Add interactive slicers and filters
-* Expand the dataset for more detailed analysis
-* Add additional business-focused visualizations
-* Develop more advanced dashboards as Power BI skills progress
+## 🚀 Future Improvements
+
+As my Power BI skills develop, this project could be expanded by:
+
+* Adding more advanced DAX measures
+* Creating additional sales and customer analysis
+* Adding interactive filters and slicers
+* Expanding the dataset for more meaningful analysis
+* Developing additional dashboards for deeper business insights
